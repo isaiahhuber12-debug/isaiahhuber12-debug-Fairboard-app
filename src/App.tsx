@@ -51,7 +51,7 @@ import {
 } from './lib/backgrounds';
 import * as repo from './services/rallyRepository';
 import { E164_PHONE_REGEX, normalizePhoneInput } from './services/smsService';
-import { useAiCoordinator } from './hooks/useAiCoordinator';
+import { useAICoordinator } from './hooks/useAICoordinator';
 import { type PendingJoinRequest, useRallyWorkspace } from './hooks/useRallyWorkspace';
 import { type HubTab, ROLE_META, type WorkspaceIdentity } from './types/rally';
 import { PersonalAppearanceModal } from './components/BackgroundCustomizerCard';
