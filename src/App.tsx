@@ -775,14 +775,7 @@ function CloudWorkspaceHost({
             })}
           </nav>
 
-          {/* AI Coordinator Slide-over Drawer */}
-          <AiCoordinatorSheet
-            open={showAiSheet}
-            onClose={() => setShowAiSheet(false)}
-            ai={ai}
-            workspaceState={state}
-            workspaceActions={actions}
-          />
+          
         </div>
       )}
 
