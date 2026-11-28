@@ -304,40 +304,7 @@ export function DashboardScreen({
         </div>
       )}
 
-      {/* Gemini AI Coordinator Callout Card */}
-      <div
-        onClick={onOpenAiCoordinator}
-        role="button"
-        tabIndex={0}
-        onKeyDown={(e) => {
-          if (e.key === 'Enter' || e.key === ' ') onOpenAiCoordinator();
-        }}
-        data-testid="dashboard_ai_coordinator_card"
-        className="flex cursor-pointer items-center justify-between gap-3 rounded-2xl border border-[var(--rally-primary)]/25 bg-[var(--rally-primary-container)]/55 p-4 text-[var(--rally-on-primary-container)] transition hover:bg-[var(--rally-primary-container)]/75"
-      >
-        <div className="flex min-w-0 flex-1 items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--rally-primary)] text-white">
-            <Sparkles className="h-5 w-5" />
-          </div>
-          <div className="min-w-0">
-            <div className="font-display text-sm font-bold">Gemini AI Coordinator</div>
-            <p className="text-xs opacity-90">
-              Summarize events, spot open shifts, or draft announcements with Gemini.
-            </p>
-          </div>
-        </div>
-        <button
-          type="button"
-          onClick={(e) => {
-            e.stopPropagation();
-            onOpenAiCoordinator();
-          }}
-          data-testid="dashboard_open_ai_button"
-          className="shrink-0 rounded-xl bg-[var(--rally-primary)] px-3.5 py-2 text-xs font-semibold text-white transition hover:brightness-110"
-        >
-          Ask AI
-        </button>
-      </div>
+     
 
       {/* Admin Pending Approval Banner */}
       {pendingCount > 0 && (
