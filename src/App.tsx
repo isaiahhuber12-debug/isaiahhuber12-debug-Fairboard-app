@@ -514,7 +514,6 @@ function CloudWorkspaceHost({
     onPendingJoinConsumed,
     handleUpgradeToGoogle
   );
-  const ai = useAiCoordinator();
 
   const [selectedTab, setSelectedTab] = useState<HubTab>('dashboard');
   const [adminSubTab, setAdminSubTab] = useState<AdminPanelSubTab>('controls');
