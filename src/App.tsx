@@ -666,16 +666,7 @@ function CloudWorkspaceHost({
                   <Palette className="h-3.5 w-3.5 text-[var(--rally-primary)]" />
                   <span className="hidden sm:inline">My Theme</span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => setShowAiSheet(true)}
-                  data-testid="open_ai_coordinator_button"
-                  title="Open Gemini AI Coordinator"
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[var(--rally-primary-container)] px-3 py-1.5 text-xs font-semibold text-[var(--rally-on-primary-container)] transition hover:brightness-95"
-                >
-                  <Sparkles className="h-4 w-4" />
-                  <span className="hidden sm:inline">AI Coordinator</span>
-                </button>
+              
                 <button
                   type="button"
                   onClick={actions.leaveSession}
