@@ -70,7 +70,6 @@ import { PollsScreen } from './components/screens/PollsScreen';
 import { ChatsScreen } from './components/screens/ChatsScreen';
 import { NotificationsScreen } from './components/screens/NotificationsScreen';
 import { AdminPanelScreen, type AdminPanelSubTab } from './components/screens/AdminPanelScreen';
-import { AiCoordinatorSheet } from './components/screens/AiCoordinatorSheet';
 
 interface NavTabItem {
   id: HubTab;
